@@ -6,3 +6,5 @@
 - src/focus/ — mapping logic into the FOCUS 1.0 schema
 - dbt/ — SQL models for aggregation and unit economics
 - dashboard/ — Superset / React dashboard configuration and notes
+
+notes
