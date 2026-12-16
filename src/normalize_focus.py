@@ -5,9 +5,17 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 PROC_DIR = BASE_DIR / "data" / "processed"
 
 
+def _load_parquet_if_exists(file_path: Path) -> pd.DataFrame:
+  if not file_path.exists():
+    raise FileNotFoundError(
+        f"Required input file not found: {file_path}. Run src/ingest.py first."
+    )
+  return pd.read_parquet(file_path)
+
+
 def normalize_billing_data() -> None:
-  aws_df = pd.read_parquet(PROC_DIR / "aws_cur_mock.parquet")
-  azure_df = pd.read_parquet(PROC_DIR / "azure_billing_mock.parquet")
+  aws_df = _load_parquet_if_exists(PROC_DIR / "aws_cur_mock.parquet")
+  azure_df = _load_parquet_if_exists(PROC_DIR / "azure_billing_mock.parquet")
 
   aws_norm = pd.DataFrame({
       "usage_date": (
@@ -37,7 +45,12 @@ def normalize_billing_data() -> None:
   output_path = PROC_DIR / "normalized_cloud_costs.parquet"
   unified_df.to_parquet(output_path, index=False)
 
-  print(f"Normalized {len(unified_df)} rows -> {output_path}")
+  provider_counts = unified_df["cloud_provider"].value_counts().to_dict()
+  total_cost = round(float(unified_df["billed_cost"].sum()), 2)
+  print(
+      f"Normalized {len(unified_df)} rows ({provider_counts}, total_cost="
+      f"{total_cost}) -> {output_path}"
+  )
 
 
 if __name__ == "__main__":
