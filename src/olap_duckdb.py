@@ -7,58 +7,66 @@ DB_PATH = PROC_DIR / "finops_olap.duckdb"
 
 
 def run_olap_queries() -> None:
-  costs_path = PROC_DIR / "normalized_cloud_costs.parquet"
-  dau_path = PROC_DIR / "daily_active_users.parquet"
+    costs_path = PROC_DIR / "normalized_cloud_costs.parquet"
+    dau_path = PROC_DIR / "daily_active_users.parquet"
 
-  if not costs_path.exists():
-    raise FileNotFoundError(
-        f"Missing {costs_path}. Run src/normalize_focus.py first."
-    )
-  if not dau_path.exists():
-    raise FileNotFoundError(
-        f"Missing {dau_path}. Run src/ingest.py first."
-    )
+    if not costs_path.exists():
+        raise FileNotFoundError(f"Missing {costs_path}. Run src/normalize_focus.py first.")
+    if not dau_path.exists():
+        raise FileNotFoundError(f"Missing {dau_path}. Run src/ingest.py first.")
 
-  con = duckdb.connect(str(DB_PATH))
-  try:
+    con = duckdb.connect(str(DB_PATH))
+
     con.execute(f"""
-            CREATE OR REPLACE TABLE fact_cloud_costs AS
-            SELECT * FROM read_parquet('{costs_path.as_posix()}');
-        """)
+        CREATE OR REPLACE VIEW focus_costs AS
+        SELECT * FROM read_parquet('{costs_path.as_posix()}')
+    """)
     con.execute(f"""
-            CREATE OR REPLACE TABLE dim_daily_users AS
-            SELECT * FROM read_parquet('{dau_path.as_posix()}');
-        """)
+        CREATE OR REPLACE VIEW daily_active_users AS
+        SELECT * FROM read_parquet('{dau_path.as_posix()}')
+    """)
 
     provider_summary = con.execute("""
-            SELECT
-                cloud_provider,
-                COUNT(*) AS line_items,
-                ROUND(SUM(billed_cost), 2) AS total_cost
-            FROM fact_cloud_costs
-            GROUP BY cloud_provider
-            ORDER BY total_cost DESC
-        """).fetchdf()
+        SELECT
+            ProviderName,
+            ROUND(SUM(EffectiveCost), 2) AS total_effective_cost,
+            ROUND(SUM(BilledCost), 2) AS total_billed_cost
+        FROM focus_costs
+        GROUP BY ProviderName
+        ORDER BY total_effective_cost DESC
+    """).fetchdf()
 
-    top_services = con.execute("""
-            SELECT
-                cloud_provider,
-                service_name,
-                ROUND(SUM(billed_cost), 2) AS service_cost
-            FROM fact_cloud_costs
-            GROUP BY cloud_provider, service_name
-            ORDER BY service_cost DESC
-            LIMIT 5
-        """).fetchdf()
+    category_summary = con.execute("""
+        SELECT
+            ProviderName,
+            ServiceCategory,
+            ROUND(SUM(EffectiveCost), 2) AS total_effective_cost
+        FROM focus_costs
+        GROUP BY ProviderName, ServiceCategory
+        ORDER BY total_effective_cost DESC
+    """).fetchdf()
 
-    print(f"Loaded DuckDB analytical tables -> {DB_PATH}")
-    print("\n--- Provider Aggregation (OLAP) ---")
+    account_summary = con.execute("""
+        SELECT
+            ProviderName,
+            BillingAccountId,
+            ROUND(SUM(EffectiveCost), 2) AS total_effective_cost
+        FROM focus_costs
+        GROUP BY ProviderName, BillingAccountId
+        ORDER BY total_effective_cost DESC
+    """).fetchdf()
+
+    print("\n--- Provider Summary ---")
     print(provider_summary.to_string(index=False))
-    print("\n--- Top 5 Services by Cost ---")
-    print(top_services.to_string(index=False))
-  finally:
+
+    print("\n--- ServiceCategory Summary ---")
+    print(category_summary.to_string(index=False))
+
+    print("\n--- Account Summary ---")
+    print(account_summary.to_string(index=False))
+
     con.close()
 
 
 if __name__ == "__main__":
-  run_olap_queries()
+    run_olap_queries()
