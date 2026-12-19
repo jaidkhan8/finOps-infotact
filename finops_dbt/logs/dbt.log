@@ -1,0 +1,290 @@
+[0m11:23:42.321243 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AA827B1010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AAFFB6D310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AA850D39D0>]}
+
+
+============================== 11:23:42.329014 | 523ca350-07dc-4927-833c-6ee78fd0226a ==============================
+[0m11:23:42.329014 [info ] [MainThread]: Running with dbt=1.12.8
+[0m11:23:42.329705 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': '.', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt debug --profiles-dir .', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Users\\RANU\\OneDrive\\Desktop\\finOps-infotact\\finops_dbt\\logs'}
+[0m11:23:42.371441 [info ] [MainThread]: dbt version: 1.12.8
+[0m11:23:42.371973 [info ] [MainThread]: python version: 3.14.2
+[0m11:23:42.372381 [info ] [MainThread]: python path: C:\Users\RANU\AppData\Local\Programs\Python\Python314\python.exe
+[0m11:23:42.372770 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m11:23:42.577477 [info ] [MainThread]: Using profiles dir at .
+[0m11:23:42.578094 [info ] [MainThread]: Using profiles.yml file at .\profiles.yml
+[0m11:23:42.578560 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\RANU\OneDrive\Desktop\finOps-infotact\finops_dbt\dbt_project.yml
+[0m11:23:42.595697 [info ] [MainThread]: adapter type: duckdb
+[0m11:23:42.596244 [info ] [MainThread]: adapter version: 1.12.0
+[0m11:23:42.694741 [info ] [MainThread]: Configuration:
+[0m11:23:42.695377 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m11:23:42.695786 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m11:23:42.696095 [info ] [MainThread]: Required dependencies:
+[0m11:23:42.696400 [debug] [MainThread]: Executing "git --help"
+[0m11:23:42.740342 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:23:42.740877 [debug] [MainThread]: STDERR: "b''"
+[0m11:23:42.741257 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:23:42.741666 [info ] [MainThread]: Connection:
+[0m11:23:42.742307 [info ] [MainThread]:   database: finops_olap
+[0m11:23:42.742852 [info ] [MainThread]:   schema: main
+[0m11:23:42.743246 [info ] [MainThread]:   path: ../data/processed/finops_olap.duckdb
+[0m11:23:42.743544 [info ] [MainThread]:   config_options: None
+[0m11:23:42.743821 [info ] [MainThread]:   extensions: None
+[0m11:23:42.744088 [info ] [MainThread]:   extension_repositories: None
+[0m11:23:42.744402 [info ] [MainThread]:   settings: {}
+[0m11:23:42.744709 [info ] [MainThread]:   external_root: .
+[0m11:23:42.745026 [info ] [MainThread]:   use_credential_provider: None
+[0m11:23:42.745363 [info ] [MainThread]:   attach: None
+[0m11:23:42.745697 [info ] [MainThread]:   filesystems: None
+[0m11:23:42.745987 [info ] [MainThread]:   plugins: None
+[0m11:23:42.746263 [info ] [MainThread]:   disable_transactions: False
+[0m11:23:42.746712 [info ] [MainThread]: Registered adapter: duckdb=1.12.0
+[0m11:23:43.122102 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m11:23:45.710269 [debug] [MainThread]: Using duckdb connection "debug"
+[0m11:23:45.710672 [debug] [MainThread]: On debug: select 1 as id
+[0m11:23:45.710909 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:23:45.754992 [debug] [MainThread]: SQL status: OK in 0.044 seconds
+[0m11:23:45.756017 [debug] [MainThread]: On debug: Close
+[0m11:23:45.756369 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m11:23:45.756785 [info ] [MainThread]: [32mAll checks passed![0m
+[0m11:23:45.757548 [debug] [MainThread]: Command `dbt debug` succeeded at 11:23:45.757438 after 3.58 seconds
+[0m11:23:45.757819 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m11:23:45.763814 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AA855A0B00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AA85713AD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AA84F1A7A0>]}
+[0m11:23:45.764585 [debug] [MainThread]: Flushing usage events
+[0m11:23:48.120347 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m11:23:51.105517 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277A5401010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277A2FED310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277A7DC79D0>]}
+
+
+============================== 11:23:51.110601 | 30af3698-7029-4892-ade2-7d42fe159df1 ==============================
+[0m11:23:51.110601 [info ] [MainThread]: Running with dbt=1.12.8
+[0m11:23:51.111378 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': '.', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run --profiles-dir .', 'log_path': 'C:\\Users\\RANU\\OneDrive\\Desktop\\finOps-infotact\\finops_dbt\\logs'}
+[0m11:23:51.508371 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '30af3698-7029-4892-ade2-7d42fe159df1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277A80DBCE0>]}
+[0m11:23:51.567102 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '30af3698-7029-4892-ade2-7d42fe159df1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277A8242690>]}
+[0m11:23:51.571842 [info ] [MainThread]: Registered adapter: duckdb=1.12.0
+[0m11:23:51.860224 [debug] [MainThread]: checksum: b951d2ca2493b0d04ea538c397e27851b263806fcc4a8a44075bf26a0b1d5a4c, vars: {}, profile: finops_dbt, target: dev, version: 1.12.8
+[0m11:23:51.861199 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m11:23:51.861673 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '30af3698-7029-4892-ade2-7d42fe159df1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277A816A350>]}
+[0m11:23:54.058761 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '30af3698-7029-4892-ade2-7d42fe159df1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277A9E6F890>]}
+[0m11:23:54.142425 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\RANU\OneDrive\Desktop\finOps-infotact\finops_dbt\target\manifest.json
+[0m11:23:54.158380 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\RANU\OneDrive\Desktop\finOps-infotact\finops_dbt\target\semantic_manifest.json
+[0m11:23:54.228023 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\RANU\OneDrive\Desktop\finOps-infotact\finops_dbt\target\osi_document.json
+[0m11:23:54.265418 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '30af3698-7029-4892-ade2-7d42fe159df1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277AA398E50>]}
+[0m11:23:54.265850 [info ] [MainThread]: Found 2 models, 1 source, 530 macros
+[0m11:23:54.266263 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '30af3698-7029-4892-ade2-7d42fe159df1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277AA430A10>]}
+[0m11:23:54.267958 [info ] [MainThread]: 
+[0m11:23:54.268395 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m11:23:54.268818 [info ] [MainThread]: 
+[0m11:23:54.269433 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m11:23:54.273816 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_finops_olap'
+[0m11:23:54.345700 [debug] [ThreadPool]: Using duckdb connection "list_finops_olap"
+[0m11:23:54.346094 [debug] [ThreadPool]: On list_finops_olap: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finops_dbt", "target_name": "dev", "connection_name": "list_finops_olap"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"finops_olap"'
+    
+  
+  
+[0m11:23:54.346368 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:23:54.388035 [debug] [ThreadPool]: SQL status: OK in 0.042 seconds
+[0m11:23:54.389379 [debug] [ThreadPool]: On list_finops_olap: Close
+[0m11:23:54.390048 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_finops_olap, now create_finops_olap_main)
+[0m11:23:54.390648 [debug] [ThreadPool]: Creating schema "database: "finops_olap"
+schema: "main"
+"
+[0m11:23:54.396997 [debug] [ThreadPool]: Using duckdb connection "create_finops_olap_main"
+[0m11:23:54.415780 [debug] [ThreadPool]: On create_finops_olap_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finops_dbt", "target_name": "dev", "connection_name": "create_finops_olap_main"} */
+select database_name, type from duckdb_databases()
+[0m11:23:54.416214 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m11:23:54.417363 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m11:23:54.418963 [debug] [ThreadPool]: Using duckdb connection "create_finops_olap_main"
+[0m11:23:54.419293 [debug] [ThreadPool]: On create_finops_olap_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finops_dbt", "target_name": "dev", "connection_name": "create_finops_olap_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='finops_olap'
+        and type != 'duckdb'
+    
+  
+[0m11:23:54.420513 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m11:23:54.421715 [debug] [ThreadPool]: Using duckdb connection "create_finops_olap_main"
+[0m11:23:54.422003 [debug] [ThreadPool]: On create_finops_olap_main: BEGIN
+[0m11:23:54.422841 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m11:23:54.423184 [debug] [ThreadPool]: Using duckdb connection "create_finops_olap_main"
+[0m11:23:54.423476 [debug] [ThreadPool]: On create_finops_olap_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finops_dbt", "target_name": "dev", "connection_name": "create_finops_olap_main"} */
+
+    
+    
+        create schema if not exists "finops_olap"."main"
+    
+[0m11:23:54.424109 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m11:23:54.424842 [debug] [ThreadPool]: On create_finops_olap_main: COMMIT
+[0m11:23:54.425222 [debug] [ThreadPool]: Using duckdb connection "create_finops_olap_main"
+[0m11:23:54.425540 [debug] [ThreadPool]: On create_finops_olap_main: COMMIT
+[0m11:23:54.426108 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m11:23:54.426447 [debug] [ThreadPool]: On create_finops_olap_main: Close
+[0m11:23:54.428117 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_finops_olap_main'
+[0m11:23:54.432181 [debug] [ThreadPool]: Using duckdb connection "list_finops_olap_main"
+[0m11:23:54.432445 [debug] [ThreadPool]: On list_finops_olap_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finops_dbt", "target_name": "dev", "connection_name": "list_finops_olap_main"} */
+select
+      'finops_olap' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'finops_olap'
+  
+[0m11:23:54.432676 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:23:54.441634 [debug] [ThreadPool]: SQL status: OK in 0.009 seconds
+[0m11:23:54.444517 [debug] [ThreadPool]: On list_finops_olap_main: Close
+[0m11:23:54.446430 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '30af3698-7029-4892-ade2-7d42fe159df1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277AA8347D0>]}
+[0m11:23:54.447232 [debug] [MainThread]: Using duckdb connection "master"
+[0m11:23:54.447595 [debug] [MainThread]: On master: BEGIN
+[0m11:23:54.447830 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:23:54.449071 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m11:23:54.449422 [debug] [MainThread]: On master: COMMIT
+[0m11:23:54.449672 [debug] [MainThread]: Using duckdb connection "master"
+[0m11:23:54.449902 [debug] [MainThread]: On master: COMMIT
+[0m11:23:54.450506 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m11:23:54.450887 [debug] [MainThread]: On master: Close
+[0m11:23:54.479435 [debug] [Thread-1 (]: Began running node model.finops_dbt.stg_focus_costs
+[0m11:23:54.479967 [info ] [Thread-1 (]: 1 of 2 START sql view model main.stg_focus_costs ............................... [RUN]
+[0m11:23:54.480587 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.finops_dbt.stg_focus_costs'
+[0m11:23:54.480954 [debug] [Thread-1 (]: Began compiling node model.finops_dbt.stg_focus_costs
+[0m11:23:54.486855 [debug] [Thread-1 (]: Writing injected SQL for node "model.finops_dbt.stg_focus_costs"
+[0m11:23:54.488853 [debug] [Thread-1 (]: Began executing node model.finops_dbt.stg_focus_costs
+[0m11:23:54.490249 [debug] [Thread-1 (]: Using duckdb connection "model.finops_dbt.stg_focus_costs"
+[0m11:23:54.490651 [debug] [Thread-1 (]: On model.finops_dbt.stg_focus_costs: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finops_dbt", "target_name": "dev", "node_id": "model.finops_dbt.stg_focus_costs"} */
+
+            select database_name, schema_name, table_name, constraint_type, referenced_table
+            from duckdb_constraints()
+            where constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+            
+[0m11:23:54.490934 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m11:23:54.499334 [debug] [Thread-1 (]: SQL status: OK in 0.008 seconds
+[0m11:23:54.526752 [debug] [Thread-1 (]: Writing runtime sql for node "model.finops_dbt.stg_focus_costs"
+[0m11:23:54.528716 [debug] [Thread-1 (]: Using duckdb connection "model.finops_dbt.stg_focus_costs"
+[0m11:23:54.529087 [debug] [Thread-1 (]: On model.finops_dbt.stg_focus_costs: BEGIN
+[0m11:23:54.529774 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m11:23:54.530202 [debug] [Thread-1 (]: Using duckdb connection "model.finops_dbt.stg_focus_costs"
+[0m11:23:54.530592 [debug] [Thread-1 (]: On model.finops_dbt.stg_focus_costs: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finops_dbt", "target_name": "dev", "node_id": "model.finops_dbt.stg_focus_costs"} */
+
+  
+  create view "finops_olap"."main"."stg_focus_costs__dbt_tmp" as (
+    ﻿select
+    ProviderName,
+    BillingAccountId,
+    ServiceCategory,
+    cast(ChargePeriodStart as date) as charge_date,
+    cast(EffectiveCost as double) as effective_cost,
+    cast(BilledCost as double) as billed_cost
+from "finops_olap"."main"."focus_costs"
+  );
+
+[0m11:23:54.532442 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m11:23:54.538212 [debug] [Thread-1 (]: Using duckdb connection "model.finops_dbt.stg_focus_costs"
+[0m11:23:54.538570 [debug] [Thread-1 (]: On model.finops_dbt.stg_focus_costs: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finops_dbt", "target_name": "dev", "node_id": "model.finops_dbt.stg_focus_costs"} */
+alter view "finops_olap"."main"."stg_focus_costs__dbt_tmp" rename to "stg_focus_costs"
+[0m11:23:54.539686 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m11:23:54.549756 [debug] [Thread-1 (]: On model.finops_dbt.stg_focus_costs: COMMIT
+[0m11:23:54.550081 [debug] [Thread-1 (]: Using duckdb connection "model.finops_dbt.stg_focus_costs"
+[0m11:23:54.550346 [debug] [Thread-1 (]: On model.finops_dbt.stg_focus_costs: COMMIT
+[0m11:23:54.553271 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m11:23:54.607473 [debug] [Thread-1 (]: Using duckdb connection "model.finops_dbt.stg_focus_costs"
+[0m11:23:54.607877 [debug] [Thread-1 (]: On model.finops_dbt.stg_focus_costs: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finops_dbt", "target_name": "dev", "node_id": "model.finops_dbt.stg_focus_costs"} */
+
+      drop view if exists "finops_olap"."main"."stg_focus_costs__dbt_backup" cascade
+    
+[0m11:23:54.608721 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m11:23:54.611788 [debug] [Thread-1 (]: On model.finops_dbt.stg_focus_costs: Close
+[0m11:23:54.614083 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '30af3698-7029-4892-ade2-7d42fe159df1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277A58C4B50>]}
+[0m11:23:54.614702 [info ] [Thread-1 (]: 1 of 2 OK created sql view model main.stg_focus_costs .......................... [[32mOK[0m in 0.13s]
+[0m11:23:54.615416 [debug] [Thread-1 (]: Finished running node model.finops_dbt.stg_focus_costs
+[0m11:23:54.616106 [debug] [Thread-2 (]: Began running node model.finops_dbt.mart_daily_account_category_costs
+[0m11:23:54.616512 [info ] [Thread-2 (]: 2 of 2 START sql table model main.mart_daily_account_category_costs ............ [RUN]
+[0m11:23:54.617143 [debug] [Thread-2 (]: Acquiring new duckdb connection 'model.finops_dbt.mart_daily_account_category_costs'
+[0m11:23:54.617523 [debug] [Thread-2 (]: Began compiling node model.finops_dbt.mart_daily_account_category_costs
+[0m11:23:54.619928 [debug] [Thread-2 (]: Writing injected SQL for node "model.finops_dbt.mart_daily_account_category_costs"
+[0m11:23:54.621038 [debug] [Thread-2 (]: Began executing node model.finops_dbt.mart_daily_account_category_costs
+[0m11:23:54.675183 [debug] [Thread-2 (]: Writing runtime sql for node "model.finops_dbt.mart_daily_account_category_costs"
+[0m11:23:54.676492 [debug] [Thread-2 (]: Using duckdb connection "model.finops_dbt.mart_daily_account_category_costs"
+[0m11:23:54.676818 [debug] [Thread-2 (]: On model.finops_dbt.mart_daily_account_category_costs: BEGIN
+[0m11:23:54.677102 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m11:23:54.677835 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m11:23:54.678200 [debug] [Thread-2 (]: Using duckdb connection "model.finops_dbt.mart_daily_account_category_costs"
+[0m11:23:54.678559 [debug] [Thread-2 (]: On model.finops_dbt.mart_daily_account_category_costs: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finops_dbt", "target_name": "dev", "node_id": "model.finops_dbt.mart_daily_account_category_costs"} */
+
+    
+
+    create  table
+      "finops_olap"."main"."mart_daily_account_category_costs__dbt_tmp"
+  
+    
+    as (
+      ﻿select
+    charge_date,
+    ProviderName,
+    BillingAccountId,
+    ServiceCategory,
+    round(sum(effective_cost), 2) as total_effective_cost,
+    round(sum(billed_cost), 2) as total_billed_cost
+from "finops_olap"."main"."stg_focus_costs"
+group by 1, 2, 3, 4
+order by charge_date, ProviderName, BillingAccountId, ServiceCategory
+    );
+    
+  
+[0m11:23:54.691827 [debug] [Thread-2 (]: SQL status: OK 240 in 0.013 seconds
+[0m11:23:54.694729 [debug] [Thread-2 (]: Using duckdb connection "model.finops_dbt.mart_daily_account_category_costs"
+[0m11:23:54.695192 [debug] [Thread-2 (]: On model.finops_dbt.mart_daily_account_category_costs: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finops_dbt", "target_name": "dev", "node_id": "model.finops_dbt.mart_daily_account_category_costs"} */
+alter table "finops_olap"."main"."mart_daily_account_category_costs__dbt_tmp" rename to "mart_daily_account_category_costs"
+[0m11:23:54.696734 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m11:23:54.706276 [debug] [Thread-2 (]: On model.finops_dbt.mart_daily_account_category_costs: COMMIT
+[0m11:23:54.707001 [debug] [Thread-2 (]: Using duckdb connection "model.finops_dbt.mart_daily_account_category_costs"
+[0m11:23:54.707283 [debug] [Thread-2 (]: On model.finops_dbt.mart_daily_account_category_costs: COMMIT
+[0m11:23:54.711055 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m11:23:54.713120 [debug] [Thread-2 (]: Using duckdb connection "model.finops_dbt.mart_daily_account_category_costs"
+[0m11:23:54.713412 [debug] [Thread-2 (]: On model.finops_dbt.mart_daily_account_category_costs: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "finops_dbt", "target_name": "dev", "node_id": "model.finops_dbt.mart_daily_account_category_costs"} */
+
+      drop table if exists "finops_olap"."main"."mart_daily_account_category_costs__dbt_backup" cascade
+    
+[0m11:23:54.714170 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m11:23:54.715261 [debug] [Thread-2 (]: On model.finops_dbt.mart_daily_account_category_costs: Close
+[0m11:23:54.715754 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '30af3698-7029-4892-ade2-7d42fe159df1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277A8E76AD0>]}
+[0m11:23:54.716240 [info ] [Thread-2 (]: 2 of 2 OK created sql table model main.mart_daily_account_category_costs ....... [[32mOK 240[0m in 0.10s]
+[0m11:23:54.716924 [debug] [Thread-2 (]: Finished running node model.finops_dbt.mart_daily_account_category_costs
+[0m11:23:54.718405 [debug] [MainThread]: Using duckdb connection "master"
+[0m11:23:54.718671 [debug] [MainThread]: On master: BEGIN
+[0m11:23:54.718937 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m11:23:54.719653 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m11:23:54.719926 [debug] [MainThread]: On master: COMMIT
+[0m11:23:54.720150 [debug] [MainThread]: Using duckdb connection "master"
+[0m11:23:54.720357 [debug] [MainThread]: On master: COMMIT
+[0m11:23:54.720766 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m11:23:54.721003 [debug] [MainThread]: On master: Close
+[0m11:23:54.721343 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m11:23:54.721552 [debug] [MainThread]: Connection 'create_finops_olap_main' was properly closed.
+[0m11:23:54.721741 [debug] [MainThread]: Connection 'list_finops_olap_main' was properly closed.
+[0m11:23:54.721927 [debug] [MainThread]: Connection 'model.finops_dbt.stg_focus_costs' was properly closed.
+[0m11:23:54.722112 [debug] [MainThread]: Connection 'model.finops_dbt.mart_daily_account_category_costs' was properly closed.
+[0m11:23:54.732282 [info ] [MainThread]: 
+[0m11:23:54.732831 [info ] [MainThread]: Finished running 1 table model, 1 view model in 0 hours 0 minutes and 0.46 seconds (0.46s).
+[0m11:23:54.733927 [debug] [MainThread]: Command end result
+[0m11:23:54.764017 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\RANU\OneDrive\Desktop\finOps-infotact\finops_dbt\target\manifest.json
+[0m11:23:54.767330 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\RANU\OneDrive\Desktop\finOps-infotact\finops_dbt\target\semantic_manifest.json
+[0m11:23:54.770731 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\RANU\OneDrive\Desktop\finOps-infotact\finops_dbt\target\osi_document.json
+[0m11:23:54.776803 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\RANU\OneDrive\Desktop\finOps-infotact\finops_dbt\target\run_results.json
+[0m11:23:54.777084 [info ] [MainThread]: 
+[0m11:23:54.777534 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m11:23:54.777935 [info ] [MainThread]: 
+[0m11:23:54.778287 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=2
+[0m11:23:54.778924 [debug] [MainThread]: Command `dbt run` succeeded at 11:23:54.778835 after 3.82 seconds
+[0m11:23:54.780428 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277AA3FBCD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277AA3555D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002779F5CA120>]}
+[0m11:23:54.780742 [debug] [MainThread]: Flushing usage events
+[0m11:23:56.286267 [debug] [MainThread]: An error was encountered while trying to flush usage events

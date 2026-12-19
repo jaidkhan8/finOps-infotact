@@ -1,0 +1,1 @@
+{"_invocation_id": "30af3698-7029-4892-ade2-7d42fe159df1", "linked": {"0": {"name": "source.finops_dbt.finops_olap.focus_costs", "type": "source", "succ": [2]}, "1": {"name": "model.finops_dbt.mart_daily_account_category_costs", "type": "model"}, "2": {"name": "model.finops_dbt.stg_focus_costs", "type": "model", "succ": [1]}}}
