@@ -18,3 +18,18 @@ models:
       - name: total_effective_cost
         tests:
           - not_null
+
+  - name: mart_daily_cost_per_dau
+    columns:
+      - name: usage_date
+        tests:
+          - not_null
+      - name: total_effective_cost
+        tests:
+          - not_null
+      - name: daily_active_users
+        tests:
+          - not_null
+      - name: cost_per_dau
+        tests:
+          - not_null
