@@ -23,5 +23,11 @@ jobs:
       - name: Verify valid migration passes
         run: python tools/contract_enforcer.py --sql migrations/valid_migration.sql --contract contracts/focus_contract.yml
 
-      - name: Gate PR on breaking migration (expected failure)
-        run: python tools/contract_enforcer.py --sql migrations/breaking_migration.sql --contract contracts/focus_contract.yml
+      - name: Verify breaking migration is rejected (expected failure)
+        run: |
+          if python tools/contract_enforcer.py --sql migrations/breaking_migration.sql --contract contracts/focus_contract.yml; then
+            echo "ERROR: Breaking migration should have failed!"
+            exit 1
+          else
+            echo "PASS: Breaking migration correctly blocked by contract enforcer."
+          fi

@@ -2,3 +2,6 @@
 finops_dbt/target/
 finops_dbt/logs/
 finops_dbt/.user.yml
+
+*.duckdb
+*.lnk
