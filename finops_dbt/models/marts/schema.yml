@@ -1,0 +1,50 @@
+﻿version: 2
+
+models:
+  - name: mart_daily_account_category_costs
+    columns:
+      - name: charge_date
+        tests:
+          - not_null
+      - name: ProviderName
+        tests:
+          - not_null
+      - name: BillingAccountId
+        tests:
+          - not_null
+      - name: ServiceCategory
+        tests:
+          - not_null
+      - name: total_effective_cost
+        tests:
+          - not_null
+
+  - name: mart_daily_cost_per_dau
+    columns:
+      - name: usage_date
+        tests:
+          - not_null
+      - name: total_effective_cost
+        tests:
+          - not_null
+      - name: daily_active_users
+        tests:
+          - not_null
+      - name: cost_per_dau
+        tests:
+          - not_null
+
+  - name: mart_cost_per_dau_anomalies
+    columns:
+      - name: usage_date
+        tests:
+          - not_null
+      - name: cost_per_dau
+        tests:
+          - not_null
+      - name: is_anomaly
+        tests:
+          - not_null
+      - name: anomaly_direction
+        tests:
+          - not_null

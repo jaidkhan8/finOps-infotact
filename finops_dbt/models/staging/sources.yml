@@ -1,0 +1,7 @@
+﻿version: 2
+
+sources:
+  - name: finops_olap
+    schema: main
+    tables:
+      - name: focus_costs
