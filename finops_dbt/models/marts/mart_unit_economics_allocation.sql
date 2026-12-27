@@ -23,7 +23,7 @@
             end
         ) as compute_cost,
         sum(coalesce(EffectiveCost, BilledCost, 0.0)) as total_effective_cost
-    from {{ source('finops_olap', 'fact_cloud_costs') }}
+    from main.fact_cloud_costs
     group by 1
 ),
 
