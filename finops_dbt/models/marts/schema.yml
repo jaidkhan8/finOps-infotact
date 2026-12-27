@@ -48,3 +48,22 @@ models:
       - name: anomaly_direction
         tests:
           - not_null
+
+  - name: mart_unit_economics_allocation
+    description: Allocates daily shared database and compute costs across Daily Active Users (DAU).
+    columns:
+      - name: charge_date
+        tests:
+          - not_null
+      - name: daily_active_users
+        tests:
+          - not_null
+      - name: db_cost_per_dau
+        tests:
+          - not_null
+      - name: compute_cost_per_dau
+        tests:
+          - not_null
+      - name: total_shared_cost_per_dau
+        tests:
+          - not_null
