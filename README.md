@@ -26,3 +26,16 @@ FOCUS 1.0 compliant cloud cost normalization, daily unit economics (cost-per-DAU
 - dbt run: PASS=4 WARN=0 ERROR=0
 - dbt test: PASS=18 WARN=0 ERROR=0
 - Cost total check: 81537.15 across 240 rows
+
+## Week 3: Unit Economics Allocation & Dashboard Scaffolding
+
+### 1. dbt Unit Economics Model
+- Model: finops_dbt/models/marts/mart_unit_economics_allocation.sql
+- Sources: main.fact_cloud_costs and data/processed/daily_active_users.parquet
+- Metrics: database_cost, compute_cost, db_cost_per_dau, compute_cost_per_dau, total_shared_cost_per_dau
+- Tests: 5 not_null checks passing in finops_dbt/models/marts/schema.yml
+
+### 2. Dashboard Data Export & Local Preview
+- Export JSON: python src/export_dashboard_data.py
+- Serve dashboard: cd dashboard && python -m http.server 8000
+- Open http://localhost:8000 in your browser.
