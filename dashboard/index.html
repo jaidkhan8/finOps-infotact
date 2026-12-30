@@ -16,6 +16,12 @@
 <body>
   <h1>FinOps Unit Economics &amp; Cost-per-DAU</h1>
   <div class="sub">Connected to mart_unit_economics_allocation &amp; mart_cost_per_dau_anomalies</div>
+    <div id="kpiRow" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:16px;">
+    <div class="card"><div class="sub">Total Shared Cost</div><div id="kpiTotalCost" style="font-size:20px;font-weight:700;margin-top:4px;">-</div></div>
+    <div class="card"><div class="sub">Avg Cost / DAU</div><div id="kpiAvgDau" style="font-size:20px;font-weight:700;margin-top:4px;">-</div></div>
+    <div class="card"><div class="sub">Total DAU (29d)</div><div id="kpiDau" style="font-size:20px;font-weight:700;margin-top:4px;">-</div></div>
+    <div class="card"><div class="sub">Flagged Anomalies</div><div id="kpiAnom" style="font-size:20px;font-weight:700;margin-top:4px;">-</div></div>
+  </div>
   <div class="grid">
     <div class="card"><canvas id="costPerDauChart"></canvas></div>
     <div class="card"><canvas id="sharedCostChart"></canvas></div>
