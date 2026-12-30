@@ -26,12 +26,27 @@
     <div class="card"><canvas id="costPerDauChart"></canvas></div>
     <div class="card"><canvas id="sharedCostChart"></canvas></div>
   </div>
+  <div class="card" style="margin-top:20px;">
+    <div class="sub">Cloud Spend Flow (Sankey Summary)</div>
+    <div id="sankeySummary" style="margin-top:10px;font-size:14px;line-height:1.7;">Loading cost allocation flow...</div>
+  </div>
   <script>
     async function init() {
       const res = await fetch("./finops_dashboard_data.json");
       const data = await res.json();
       const rows = data.unit_economics || [];
       const labels = rows.map(r => r.charge_date);
+      const dbSum = rows.reduce((s, r) => s + Number(r.database_cost || 0), 0);
+      const compSum = rows.reduce((s, r) => s + Number(r.compute_cost || 0), 0);
+      const totalEff = rows.reduce((s, r) => s + Number(r.total_effective_cost || 0), 0);
+      const otherSum = Math.max(totalEff - (dbSum + compSum), 0);
+      const el = document.getElementById("sankeySummary");
+      if (el) {
+        el.innerHTML = `
+          <div><strong>Effective Cost</strong> → Database: <strong>${dbSum.toFixed(2)}</strong> | Compute: <strong>${compSum.toFixed(2)}</strong> | Other: <strong>${otherSum.toFixed(2)}</strong></div>
+          <div><strong>Shared Cost (DB + Compute)</strong> → Allocated across <strong>${totalDau.toLocaleString()}</strong> DAU (Avg <strong>${avgDauCost.toFixed(4)}</strong> / DAU)</div>
+        `;
+      }
 
       new Chart(document.getElementById("costPerDauChart"), {
         type: "line",
