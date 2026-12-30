@@ -1,0 +1,20 @@
+﻿table: focus_costs
+columns:
+  ProviderName:
+    type: VARCHAR
+    nullable: false
+  BillingAccountId:
+    type: VARCHAR
+    nullable: false
+  ServiceCategory:
+    type: VARCHAR
+    nullable: false
+  EffectiveCost:
+    type: DOUBLE
+    nullable: false
+  BilledCost:
+    type: DOUBLE
+    nullable: false
+  ChargePeriodStart:
+    type: TIMESTAMP
+    nullable: false

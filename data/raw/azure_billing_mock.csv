@@ -1,0 +1,181 @@
+Date,SubscriptionId,ServiceName,CostInBillingCurrency,Currency
+2026-11-16,sub-prod-01,Virtual Machines,374.34,USD
+2026-11-16,sub-prod-01,Azure SQL Database,182.64,USD
+2026-11-16,sub-prod-01,Storage,62.04,USD
+2026-11-16,sub-analytics-02,Virtual Machines,396.4,USD
+2026-11-16,sub-analytics-02,Azure SQL Database,208.4,USD
+2026-11-16,sub-analytics-02,Storage,54.07,USD
+2026-11-17,sub-prod-01,Virtual Machines,424.82,USD
+2026-11-17,sub-prod-01,Azure SQL Database,205.87,USD
+2026-11-17,sub-prod-01,Storage,49.96,USD
+2026-11-17,sub-analytics-02,Virtual Machines,376.21,USD
+2026-11-17,sub-analytics-02,Azure SQL Database,164.0,USD
+2026-11-17,sub-analytics-02,Storage,49.3,USD
+2026-11-18,sub-prod-01,Virtual Machines,348.87,USD
+2026-11-18,sub-prod-01,Azure SQL Database,199.68,USD
+2026-11-18,sub-prod-01,Storage,53.96,USD
+2026-11-18,sub-analytics-02,Virtual Machines,417.93,USD
+2026-11-18,sub-analytics-02,Azure SQL Database,201.42,USD
+2026-11-18,sub-analytics-02,Storage,51.9,USD
+2026-11-19,sub-prod-01,Virtual Machines,412.71,USD
+2026-11-19,sub-prod-01,Azure SQL Database,199.4,USD
+2026-11-19,sub-prod-01,Storage,58.39,USD
+2026-11-19,sub-analytics-02,Virtual Machines,412.0,USD
+2026-11-19,sub-analytics-02,Azure SQL Database,187.66,USD
+2026-11-19,sub-analytics-02,Storage,56.13,USD
+2026-11-20,sub-prod-01,Virtual Machines,357.65,USD
+2026-11-20,sub-prod-01,Azure SQL Database,163.26,USD
+2026-11-20,sub-prod-01,Storage,53.96,USD
+2026-11-20,sub-analytics-02,Virtual Machines,347.46,USD
+2026-11-20,sub-analytics-02,Azure SQL Database,184.79,USD
+2026-11-20,sub-analytics-02,Storage,60.83,USD
+2026-11-21,sub-prod-01,Virtual Machines,369.33,USD
+2026-11-21,sub-prod-01,Azure SQL Database,207.9,USD
+2026-11-21,sub-prod-01,Storage,49.51,USD
+2026-11-21,sub-analytics-02,Virtual Machines,325.59,USD
+2026-11-21,sub-analytics-02,Azure SQL Database,166.63,USD
+2026-11-21,sub-analytics-02,Storage,58.67,USD
+2026-11-22,sub-prod-01,Virtual Machines,364.25,USD
+2026-11-22,sub-prod-01,Azure SQL Database,166.5,USD
+2026-11-22,sub-prod-01,Storage,48.7,USD
+2026-11-22,sub-analytics-02,Virtual Machines,432.66,USD
+2026-11-22,sub-analytics-02,Azure SQL Database,213.29,USD
+2026-11-22,sub-analytics-02,Storage,58.3,USD
+2026-11-23,sub-prod-01,Virtual Machines,374.96,USD
+2026-11-23,sub-prod-01,Azure SQL Database,173.03,USD
+2026-11-23,sub-prod-01,Storage,51.8,USD
+2026-11-23,sub-analytics-02,Virtual Machines,389.03,USD
+2026-11-23,sub-analytics-02,Azure SQL Database,171.58,USD
+2026-11-23,sub-analytics-02,Storage,60.88,USD
+2026-11-24,sub-prod-01,Virtual Machines,379.31,USD
+2026-11-24,sub-prod-01,Azure SQL Database,180.3,USD
+2026-11-24,sub-prod-01,Storage,49.13,USD
+2026-11-24,sub-analytics-02,Virtual Machines,334.79,USD
+2026-11-24,sub-analytics-02,Azure SQL Database,195.0,USD
+2026-11-24,sub-analytics-02,Storage,49.56,USD
+2026-11-25,sub-prod-01,Virtual Machines,332.43,USD
+2026-11-25,sub-prod-01,Azure SQL Database,189.24,USD
+2026-11-25,sub-prod-01,Storage,54.85,USD
+2026-11-25,sub-analytics-02,Virtual Machines,429.91,USD
+2026-11-25,sub-analytics-02,Azure SQL Database,194.09,USD
+2026-11-25,sub-analytics-02,Storage,54.56,USD
+2026-11-26,sub-prod-01,Virtual Machines,335.38,USD
+2026-11-26,sub-prod-01,Azure SQL Database,199.82,USD
+2026-11-26,sub-prod-01,Storage,51.39,USD
+2026-11-26,sub-analytics-02,Virtual Machines,398.17,USD
+2026-11-26,sub-analytics-02,Azure SQL Database,202.94,USD
+2026-11-26,sub-analytics-02,Storage,59.43,USD
+2026-11-27,sub-prod-01,Virtual Machines,359.15,USD
+2026-11-27,sub-prod-01,Azure SQL Database,215.82,USD
+2026-11-27,sub-prod-01,Storage,51.55,USD
+2026-11-27,sub-analytics-02,Virtual Machines,381.72,USD
+2026-11-27,sub-analytics-02,Azure SQL Database,176.09,USD
+2026-11-27,sub-analytics-02,Storage,62.19,USD
+2026-11-28,sub-prod-01,Virtual Machines,359.02,USD
+2026-11-28,sub-prod-01,Azure SQL Database,205.5,USD
+2026-11-28,sub-prod-01,Storage,57.67,USD
+2026-11-28,sub-analytics-02,Virtual Machines,365.6,USD
+2026-11-28,sub-analytics-02,Azure SQL Database,166.88,USD
+2026-11-28,sub-analytics-02,Storage,59.07,USD
+2026-11-29,sub-prod-01,Virtual Machines,422.7,USD
+2026-11-29,sub-prod-01,Azure SQL Database,172.7,USD
+2026-11-29,sub-prod-01,Storage,51.87,USD
+2026-11-29,sub-analytics-02,Virtual Machines,411.62,USD
+2026-11-29,sub-analytics-02,Azure SQL Database,216.89,USD
+2026-11-29,sub-analytics-02,Storage,55.01,USD
+2026-11-30,sub-prod-01,Virtual Machines,345.77,USD
+2026-11-30,sub-prod-01,Azure SQL Database,207.34,USD
+2026-11-30,sub-prod-01,Storage,58.55,USD
+2026-11-30,sub-analytics-02,Virtual Machines,407.24,USD
+2026-11-30,sub-analytics-02,Azure SQL Database,168.97,USD
+2026-11-30,sub-analytics-02,Storage,48.79,USD
+2026-12-01,sub-prod-01,Virtual Machines,325.83,USD
+2026-12-01,sub-prod-01,Azure SQL Database,193.15,USD
+2026-12-01,sub-prod-01,Storage,57.21,USD
+2026-12-01,sub-analytics-02,Virtual Machines,335.07,USD
+2026-12-01,sub-analytics-02,Azure SQL Database,169.5,USD
+2026-12-01,sub-analytics-02,Storage,53.67,USD
+2026-12-02,sub-prod-01,Virtual Machines,413.84,USD
+2026-12-02,sub-prod-01,Azure SQL Database,174.76,USD
+2026-12-02,sub-prod-01,Storage,55.51,USD
+2026-12-02,sub-analytics-02,Virtual Machines,392.09,USD
+2026-12-02,sub-analytics-02,Azure SQL Database,210.96,USD
+2026-12-02,sub-analytics-02,Storage,56.7,USD
+2026-12-03,sub-prod-01,Virtual Machines,408.05,USD
+2026-12-03,sub-prod-01,Azure SQL Database,208.04,USD
+2026-12-03,sub-prod-01,Storage,48.49,USD
+2026-12-03,sub-analytics-02,Virtual Machines,330.59,USD
+2026-12-03,sub-analytics-02,Azure SQL Database,195.38,USD
+2026-12-03,sub-analytics-02,Storage,49.16,USD
+2026-12-04,sub-prod-01,Virtual Machines,329.32,USD
+2026-12-04,sub-prod-01,Azure SQL Database,171.45,USD
+2026-12-04,sub-prod-01,Storage,47.63,USD
+2026-12-04,sub-analytics-02,Virtual Machines,390.39,USD
+2026-12-04,sub-analytics-02,Azure SQL Database,200.3,USD
+2026-12-04,sub-analytics-02,Storage,53.24,USD
+2026-12-05,sub-prod-01,Virtual Machines,388.12,USD
+2026-12-05,sub-prod-01,Azure SQL Database,185.23,USD
+2026-12-05,sub-prod-01,Storage,47.56,USD
+2026-12-05,sub-analytics-02,Virtual Machines,365.59,USD
+2026-12-05,sub-analytics-02,Azure SQL Database,191.35,USD
+2026-12-05,sub-analytics-02,Storage,48.43,USD
+2026-12-06,sub-prod-01,Virtual Machines,396.24,USD
+2026-12-06,sub-prod-01,Azure SQL Database,205.9,USD
+2026-12-06,sub-prod-01,Storage,48.97,USD
+2026-12-06,sub-analytics-02,Virtual Machines,384.11,USD
+2026-12-06,sub-analytics-02,Azure SQL Database,190.81,USD
+2026-12-06,sub-analytics-02,Storage,60.9,USD
+2026-12-07,sub-prod-01,Virtual Machines,364.9,USD
+2026-12-07,sub-prod-01,Azure SQL Database,182.38,USD
+2026-12-07,sub-prod-01,Storage,52.15,USD
+2026-12-07,sub-analytics-02,Virtual Machines,366.26,USD
+2026-12-07,sub-analytics-02,Azure SQL Database,200.59,USD
+2026-12-07,sub-analytics-02,Storage,51.65,USD
+2026-12-08,sub-prod-01,Virtual Machines,395.15,USD
+2026-12-08,sub-prod-01,Azure SQL Database,177.92,USD
+2026-12-08,sub-prod-01,Storage,58.88,USD
+2026-12-08,sub-analytics-02,Virtual Machines,346.07,USD
+2026-12-08,sub-analytics-02,Azure SQL Database,201.1,USD
+2026-12-08,sub-analytics-02,Storage,60.95,USD
+2026-12-09,sub-prod-01,Virtual Machines,414.3,USD
+2026-12-09,sub-prod-01,Azure SQL Database,195.34,USD
+2026-12-09,sub-prod-01,Storage,59.66,USD
+2026-12-09,sub-analytics-02,Virtual Machines,413.64,USD
+2026-12-09,sub-analytics-02,Azure SQL Database,215.42,USD
+2026-12-09,sub-analytics-02,Storage,50.93,USD
+2026-12-10,sub-prod-01,Virtual Machines,414.11,USD
+2026-12-10,sub-prod-01,Azure SQL Database,189.55,USD
+2026-12-10,sub-prod-01,Storage,56.64,USD
+2026-12-10,sub-analytics-02,Virtual Machines,429.16,USD
+2026-12-10,sub-analytics-02,Azure SQL Database,168.32,USD
+2026-12-10,sub-analytics-02,Storage,48.68,USD
+2026-12-11,sub-prod-01,Virtual Machines,353.84,USD
+2026-12-11,sub-prod-01,Azure SQL Database,182.26,USD
+2026-12-11,sub-prod-01,Storage,51.94,USD
+2026-12-11,sub-analytics-02,Virtual Machines,340.97,USD
+2026-12-11,sub-analytics-02,Azure SQL Database,169.92,USD
+2026-12-11,sub-analytics-02,Storage,62.2,USD
+2026-12-12,sub-prod-01,Virtual Machines,404.82,USD
+2026-12-12,sub-prod-01,Azure SQL Database,215.72,USD
+2026-12-12,sub-prod-01,Storage,48.7,USD
+2026-12-12,sub-analytics-02,Virtual Machines,419.96,USD
+2026-12-12,sub-analytics-02,Azure SQL Database,197.81,USD
+2026-12-12,sub-analytics-02,Storage,48.76,USD
+2026-12-13,sub-prod-01,Virtual Machines,357.42,USD
+2026-12-13,sub-prod-01,Azure SQL Database,213.85,USD
+2026-12-13,sub-prod-01,Storage,59.64,USD
+2026-12-13,sub-analytics-02,Virtual Machines,335.61,USD
+2026-12-13,sub-analytics-02,Azure SQL Database,218.33,USD
+2026-12-13,sub-analytics-02,Storage,61.26,USD
+2026-12-14,sub-prod-01,Virtual Machines,350.45,USD
+2026-12-14,sub-prod-01,Azure SQL Database,169.65,USD
+2026-12-14,sub-prod-01,Storage,59.57,USD
+2026-12-14,sub-analytics-02,Virtual Machines,345.6,USD
+2026-12-14,sub-analytics-02,Azure SQL Database,213.41,USD
+2026-12-14,sub-analytics-02,Storage,57.58,USD
+2026-12-15,sub-prod-01,Virtual Machines,414.31,USD
+2026-12-15,sub-prod-01,Azure SQL Database,214.38,USD
+2026-12-15,sub-prod-01,Storage,59.49,USD
+2026-12-15,sub-analytics-02,Virtual Machines,402.59,USD
+2026-12-15,sub-analytics-02,Azure SQL Database,209.26,USD
+2026-12-15,sub-analytics-02,Storage,47.41,USD

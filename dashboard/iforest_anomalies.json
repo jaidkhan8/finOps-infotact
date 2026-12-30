@@ -1,0 +1,33 @@
+{
+  "total_rows": 29,
+  "anomaly_count": 3,
+  "anomalies": [
+    {
+      "charge_date": "2026-11-29",
+      "database_cost": 604.69,
+      "compute_cost": 951.28,
+      "total_effective_cost": 2769.71,
+      "total_shared_cost_per_dau": 1.136574,
+      "is_anomaly": true,
+      "anomaly_score": -0.0405
+    },
+    {
+      "charge_date": "2026-12-14",
+      "database_cost": 907.05,
+      "compute_cost": 1242.07,
+      "total_effective_cost": 3395.23,
+      "total_shared_cost_per_dau": 1.30964,
+      "is_anomaly": true,
+      "anomaly_score": -0.1969
+    },
+    {
+      "charge_date": "2026-12-15",
+      "database_cost": 955.67,
+      "compute_cost": 1404.61,
+      "total_effective_cost": 3556.54,
+      "total_shared_cost_per_dau": 1.456963,
+      "is_anomaly": true,
+      "anomaly_score": -0.2304
+    }
+  ]
+}

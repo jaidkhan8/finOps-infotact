@@ -1,0 +1,7 @@
+﻿finops_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/processed/finops_olap.duckdb
+      threads: 4

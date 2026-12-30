@@ -1,0 +1,20 @@
+﻿version: 2
+
+models:
+  - name: stg_focus_costs
+    columns:
+      - name: ProviderName
+        tests:
+          - not_null
+      - name: BillingAccountId
+        tests:
+          - not_null
+      - name: ServiceCategory
+        tests:
+          - not_null
+      - name: charge_date
+        tests:
+          - not_null
+      - name: effective_cost
+        tests:
+          - not_null

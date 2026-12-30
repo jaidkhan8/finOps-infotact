@@ -1,0 +1,79 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FinOps Unit Economics Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 24px; background: #0f172a; color: #e2e8f0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 20px; margin-top: 20px; }
+    .card { background: #1e293b; border-radius: 12px; padding: 18px; border: 1px solid #334155; }
+    h1 { margin: 0 0 6px; font-size: 22px; }
+    .sub { color: #94a3b8; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <h1>FinOps Unit Economics &amp; Cost-per-DAU</h1>
+  <div class="sub">Connected to mart_unit_economics_allocation &amp; mart_cost_per_dau_anomalies</div>
+    <div id="kpiRow" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:16px;">
+    <div class="card"><div class="sub">Total Shared Cost</div><div id="kpiTotalCost" style="font-size:20px;font-weight:700;margin-top:4px;">-</div></div>
+    <div class="card"><div class="sub">Avg Cost / DAU</div><div id="kpiAvgDau" style="font-size:20px;font-weight:700;margin-top:4px;">-</div></div>
+    <div class="card"><div class="sub">Total DAU (29d)</div><div id="kpiDau" style="font-size:20px;font-weight:700;margin-top:4px;">-</div></div>
+    <div class="card"><div class="sub">Flagged Anomalies</div><div id="kpiAnom" style="font-size:20px;font-weight:700;margin-top:4px;">-</div></div>
+  </div>
+  <div class="grid">
+    <div class="card"><canvas id="costPerDauChart"></canvas></div>
+    <div class="card"><canvas id="sharedCostChart"></canvas></div>
+  </div>
+  <div class="card" style="margin-top:20px;">
+    <div class="sub">Cloud Spend Flow (Sankey Summary)</div>
+    <div id="sankeySummary" style="margin-top:10px;font-size:14px;line-height:1.7;">Loading cost allocation flow...</div>
+  </div>
+  <script>
+    async function init() {
+      const res = await fetch("./finops_dashboard_data.json");
+      const data = await res.json();
+      const rows = data.unit_economics || [];
+      const labels = rows.map(r => r.charge_date);
+      const dbSum = rows.reduce((s, r) => s + Number(r.database_cost || 0), 0);
+      const compSum = rows.reduce((s, r) => s + Number(r.compute_cost || 0), 0);
+      const totalEff = rows.reduce((s, r) => s + Number(r.total_effective_cost || 0), 0);
+      const otherSum = Math.max(totalEff - (dbSum + compSum), 0);
+      const el = document.getElementById("sankeySummary");
+      if (el) {
+        el.innerHTML = `
+          <div><strong>Effective Cost</strong> → Database: <strong>${dbSum.toFixed(2)}</strong> | Compute: <strong>${compSum.toFixed(2)}</strong> | Other: <strong>${otherSum.toFixed(2)}</strong></div>
+          <div><strong>Shared Cost (DB + Compute)</strong> → Allocated across <strong>${totalDau.toLocaleString()}</strong> DAU (Avg <strong>${avgDauCost.toFixed(4)}</strong> / DAU)</div>
+        `;
+      }
+
+      new Chart(document.getElementById("costPerDauChart"), {
+        type: "line",
+        data: {
+          labels,
+          datasets: [
+            { label: "DB Cost / DAU", data: rows.map(r => r.db_cost_per_dau), borderColor: "#38bdf8", tension: 0.25 },
+            { label: "Compute Cost / DAU", data: rows.map(r => r.compute_cost_per_dau), borderColor: "#f59e0b", tension: 0.25 },
+            { label: "Total Shared Cost / DAU", data: rows.map(r => r.total_shared_cost_per_dau), borderColor: "#34d399", tension: 0.25 }
+          ]
+        },
+        options: { responsive: true, plugins: { title: { display: true, text: "Allocated Shared Cost per DAU", color: "#f8fafc" } } }
+      });
+
+      new Chart(document.getElementById("sharedCostChart"), {
+        type: "bar",
+        data: {
+          labels,
+          datasets: [
+            { label: "Database Cost", data: rows.map(r => r.database_cost), backgroundColor: "#0284c7" },
+            { label: "Compute Cost", data: rows.map(r => r.compute_cost), backgroundColor: "#d97706" }
+          ]
+        },
+        options: { responsive: true, scales: { x: { stacked: true }, y: { stacked: true } }, plugins: { title: { display: true, text: "Daily Database vs Compute Cost", color: "#f8fafc" } } }
+      });
+    }
+    init();
+  </script>
+</body>
+</html>

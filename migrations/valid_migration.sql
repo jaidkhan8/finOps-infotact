@@ -1,0 +1,1 @@
+﻿ALTER TABLE focus_costs ADD COLUMN RegionName VARCHAR;
